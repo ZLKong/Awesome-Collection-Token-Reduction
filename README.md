@@ -20,7 +20,7 @@ If you find our work useful for your project, please consider citing our paper a
 ```
 
 ## 📢 News
-- **`2026/11/27`** Added WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
+- **`2026/12/02`** Added WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
 - **`2026/01/12`** 🔥🔥 Added new section 🤖***Agentic Systems***.
 - **`2026/01/12`** 🔥🔥 Update paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/pdf/2505.18227v4)": ***Add Agent, Efficient Reasoning, VLA and more reference works***.
 - **`2025/05/25`** Checkout our newly released **position** paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/abs/2505.18227)", which demonstrates how token reduction is leveraged for **more than just efficiency gains**, and outlines key future directions.
@@ -55,6 +55,8 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**ECCV'26**] Background Blurring Matters: Improving Visual Grounding by Merging Text-Irrelevant Tokens [[Paper](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8758.pdf)] [[Code](https://github.com/Mr-Bigworth/ToB)]
 * [**ECCV'26**] TRaM-VSR: Importance-Aware Token Routing and Merging for One-Step Diffusion Video Super-Resolution [[Paper](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1923.pdf)] [[Code](https://github.com/Ree1s/TRaM-VSR)]
 * [**ECCV'26**] Less Tokens, Better Forecasts: Sparse Residual Routing for Efficient Weather Prediction [[Paper](https://arxiv.org/pdf/2607.02829)] [[Code](https://github.com/janet-sw/Sparse-Reslim)]
+* [**ACM MM'26**] Not All Tokens Matter: Semantic-Guided Token-Selective OptimalTransport for Brain-Image Alignment [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836466)] [[Code](https://github.com/CzhiL/SG-OT)]
+* [**ACM MM'26**] Internal Token Compression with Lightweight Adaptation for High-Resolution Monocular Depth Models [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835599)]
 * [**ACM MM'26**] RCTR: Risk-Calibrated Token Routing for Long-Horizon OnlineVideo Inpainting [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835830)]
 * [**IJCAI'26**] Joint Neural Architecture Search and Token Pruning for Efficient Visual Tracking [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/2992.pdf)] [[Code](https://github.com/Cyhoon84/NASTrack)]
 * [**ICML'26**] Variable-Length Tokenization via Learnable Global Merging for Diffusion Transformers [[Paper](https://openreview.net/pdf?id=6ER1mP51np)]
@@ -228,6 +230,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**EMNLP'26**] PATS: Process-Level Adaptive Thinking Mode Switching [[Paper](https://arxiv.org/pdf/2505.19250)] [[Code](https://github.com/NJUNLP/PATS)] 
 * [**EMNLP'26**] Dynamic Rollout Editing for Reducing Overthinking in RL-Trained Reasoning Models [[Paper](https://arxiv.org/pdf/2606.17890)]
 * [**EMNLP'26**] HybridThinker: Efficient Chain-of-Thought Reasoning via Compressed Memory and Transient Thought Steps [[Paper](https://arxiv.org/pdf/2606.03768)]
+* [**ACM MM'26**] Probe and Skip: Self-Predictive Token Skipping for Efficient Long-Context LLM Inference [[Paper](https://arxiv.org/pdf/2601.13155)] [[Code](https://github.com/Wuzimeng/SPTS)]
 * [**IJCAI'26**] Adaptive GoGI-Skip: Coupling Goal-Gradient Importance with Dynamic Uncertainty for Efficient Reasoning [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/3204.pdf)]
 * [**IJCAI'26**] Sprint or Delve: A Distribution-Aware Approach to Efficient Reasoning [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/2631.pdf)]
 * [**IJCAI'26**] TS-PEFT: Unveiling Token-Level Redundancy in Parameter-Efficient Fine-Tuning [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/1673.pdf)]
@@ -340,6 +343,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**EMNLP'25**] TokenSkip: Controllable Chain-of-Thought Compression in LLMs [[Paper](https://arxiv.org/pdf/2502.12067)] [[Code](https://github.com/hemingkx/TokenSkip)]
 * [**EMNLP'25**] TokenSelect: Efficient Long-Context Inference and Length Extrapolation for LLMs via Dynamic Token-Level KV Cache Selection [[Paper](https://arxiv.org/pdf/2411.02886)] [[Code](https://github.com/pzs19/TokenSelect)]
 * [**EMNLP'25**] LightThinker: Thinking Step-by-Step Compression [[Paper](https://arxiv.org/pdf/2502.15589)] [[Code](https://github.com/zjunlp/LightThinker)]
+* [**NeurIPS'25**] Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals [[Paper](https://arxiv.org/pdf/2502.01025)] [[Code](https://github.com/ruoyuxie/when-to-stop)]
 * [**NeurIPSW'25**] Adaptive Dual Reasoner: Large Reasoning Models Can Think Efficiently by Hybrid Reasoning [[Paper](https://arxiv.org/pdf/2510.10207)]
 * [**NeurIPSW'25**] The First Few Tokens Are All You Need: An Efficient and Effective Unsupervised Prefix Fine-Tuning Method for Reasoning Models [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/0d6da26625f780df1572cf7c8dc3faa6-Paper-Conference.pdf)] [[Code](https://github.com/1KE-JI/UPFT)]
 * [**NeurIPSW'25**] Chopping Trees: Semantic Similarity Based Dynamic Pruning for Tree-of-Thought Reasoning [[Paper](https://arxiv.org/pdf/2511.00640)] [[Code](https://github.com/kimjoonghokim/SSDP)]
@@ -457,11 +461,24 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**EMNLP'26**] Multi-Image Visual Token Pruning in Large Visual Language Models [[Paper](https://arxiv.org/pdf/2608.26806)] [[Code](https://github.com/zry13/AVTP)]
 * [**EMNLP'26**] Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization [[Paper](https://arxiv.org/pdf/2609.03158)]
 * [**IROS'26**] History-Conditioned Spatio-Temporal Visual Token Pruning for Efficient Vision-Language Navigation [[Paper](https://arxiv.org/pdf/2603.06480)] [[Code](https://wqtwjt1996.github.io/publications/2026-vln.html)]
+* [**ACM MM'26**] HieraVid: Hierarchical Token Pruning for Fast Video Large Language Models [[Paper](https://doi.org/10.1145/3767308.3836057)]
+* [**ACM MM'26**] CRISPR: Context-Refined Information Spatial Pooling with Region-awareness for Efficient Visual Token Compression in VLMs [[Paper](https://doi.org/10.1145/3767308.3835007)]
+* [**ACM MM'26**] Capturing Token Tendencies for Training-Free Token Pruning in Multimodal Large Language Models [[Paper](https://doi.org/10.1145/3767308.3834978)]
+* [**ACM MM'26**] MERIT: Dynamics-Aware Visual Token Compression for High-Resolution Document Understanding in Multimodal Large Language Models [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836212)]
+* [**ACM MM'26**] MEP-ARAS: Enabling Modality Expansion in Multimodal Emotion Recognition via Prompted Token Selection and Attention Shifting [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835219)]
+* [**ACM MM'26**] Active Token Pruning for Efficient Multimodal Reasoning [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836361)]
+* [**ACM MM'26**] GSTEP: Global Spatio-Temporal Density-Driven Visual Token Pruning for Efficient Video Large Language Models [[Paper](https://arxiv.org/pdf/2608.03083)] [[Code](https://github.com/yeluoy/GSTEP)]
+* [**ACM MM'26**] Visual Token Pruning in Vision-Language Models Based on Entropy Maximization Optimization [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836375)]
+* [**ACM MM'26**] LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models [[Paper](https://arxiv.org/pdf/2610.36986)]
+* [**ACM MM'26**] When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction [[Paper](https://arxiv.org/pdf/2610.16615)]
+* [**ACM MM'26**] Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836530)]
+* [**ACM MM'26**] GazePruning: Gaze-Guided Token Pruning for LVLMs in Virtual Reality [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836502)]
+* [**ACM MM'26**] DTR: Towards Optimal Token Compression with Data-drivenToken Ranking for Efficient Vision-Language Model Inference [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835639)]
 * [**ACM MM'26**] HeadRouter: Dynamic Head-Weight Routing for Task-Adaptive Audio Token Pruning in Large Audio Language Models [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835452)] [[Code](https://dabdans.github.io/HeadRouter/)]
 * [**ACM MM'26**] Are We Pruning the Right Tokens? Refining Text-Guided Relevance for Visual Token Pruning [[Paper](https://dl.acm.org/doi/abs/10.1145/3767308.3835414)]
 * [**ACM MM'26**] Can Visual Input Be Compressed? A Visual Input Token Compression Benchmark for Large Multimodal Models [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835379)]
 * [**ACM MM'26**] Visual Token Compression Enhances Robustness of MLLMs [[Paper](https://arxiv.org/pdf/2607.22716)] [[Code](https://github.com/Eurek001/OOD-VTP)]
-* [**ACM MM'26**] GAZE: Grounding-Aware Zone-Adaptive Visual Token Selectionwith Focal-Spatial Synergy for Efficient MLLMs [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835268)]
+* [**ACM MM'26**] GAZE: Grounding-Aware Zone-Adaptive Visual Token Selection with Focal-Spatial Synergy for Efficient MLLMs [[Paper](https://dl.acm.org/doi/10.1145/3767308.3835268)]
 * [**ACM MM'26**] Token-Budget Distillation: Transferring Full-Token Semantics to Compressed Video Vision-Language Models [[Paper](https://arxiv.org/pdf/2608.28138)]
 * [**ACM MM'26**] HiSC: Hierarchical Spatial Clustering Token Compression for Efficient 3D Scene Understanding [[Paper](https://arxiv.org/pdf/2608.04610)] [[Code](https://github.com/elecreak/HiSC)]
 * [**ACM MM'26**] OmniDTBC: Dynamic Token Budget Compression forVideo-Audio Large Language Model [[Paper](https://dl.acm.org/doi/10.1145/3767308.3836332)]
@@ -529,6 +546,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**ACL'26**] VisPCO: Visual Token Pruning Configuration Optimization via Budget-Aware Pareto-Frontier Learning for Vision-Language Models [[Paper](https://arxiv.org/pdf/2604.15188)]
 * [**ACL'26**] Are We Using the Right Benchmark: An Evaluation Framework for Visual Token Compression Methods [[Paper](https://arxiv.org/pdf/2510.07143)] [[Code](https://github.com/Chenfei-Liao/VTC-Bench)]
 * [**ACL'26**] HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models [[Paper](https://arxiv.org/pdf/2508.00553)] [[Code](https://github.com/Danielement321/HiPrune)]
+* [**CVPR'26**] Collaborative Multi-Mode Pruning for Vision-Language Models [[Paper](https://arxiv.org/pdf/2604.02956)] [[Code](https://github.com/Wuzimeng/CoMP)]
 * [**CVPR'26**] A More Word-like Image Tokenization for MLLMs [[Paper](https://arxiv.org/pdf/2605.17954)] [[Code](https://github.com/snuviplab/DiVT)]
 * [**CVPR'26**] Fast-ThinkAct: Efficient Vision-Language-Action Reasoning via Verbalizable Latent Planning [[Paper](https://arxiv.org/pdf/2601.09708)] [[Code](https://jasper0314-huang.github.io/fast-thinkact/)]
 * [**CVPR'26**] Latent Implicit Visual Reasoning [[Paper](https://arxiv.org/pdf/2512.21218)] [[Code](https://www.chuyishang.com/livr/)]
@@ -588,6 +606,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**CVPR'26**] ZOO-Prune: Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models [[Paper](https://arxiv.org/pdf/2509.24837v2)] [[Code](https://github.com/AIM-SKKU/ZOO-Prune)]
 * [**CVPR'26**] OTPrune: Distribution-Aligned Visual Token Pruning via Optimal Transport [[Paper](https://arxiv.org/pdf/2602.20205)] [[Code](https://github.com/xiwenc1/OTPrune)]
 * [**CVPR'26**] Accelerating Streaming Video Large Language Models via Hierarchical Token Compression [[Paper](https://arxiv.org/pdf/2512.00891)] [[Code](https://github.com/lern-to-write/STC)]
+* [**ICLR'26**] LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models [[Paper](https://arxiv.org/pdf/2604.23950)]
 * [**ICLR'26**] VideoChat-Flash: Hierarchical Compression for Long-Context Video Modeling [[Paper](https://openreview.net/pdf?id=MUjdNcfNPv)][[Code](https://github.com/OpenGVLab/VideoChat-Flash)]
 * [**ICLR'26**] Sparsity Forcing: Reinforcing Token Sparsity of MLLMs [[Paper](https://arxiv.org/pdf/2504.18579)]
 * [**ICLR'26**] Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding [[Paper](https://openreview.net/pdf?id=MZi9SYPVz5)][[Code](https://github.com/bingjunluo/ST-GridPool)]
