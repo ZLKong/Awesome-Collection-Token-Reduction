@@ -93,6 +93,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**AAAI'26**] V-Pruner: A Fast and Globally-informed Token Pruning Framework for Vision Transformer [[Paper](https://ojs.aaai.org/index.php/AAAI/article/download/40737/44698)] [[Code](https://github.com/Yaoguangzhen/V-Pruner)]
 * [**AAAI'26**] CompTrack: Information Bottleneck-Guided Low-Rank Dynamic Token Compression for Point Cloud Tracking [[Paper](https://arxiv.org/pdf/2511.15580)]
 * [**3DV'26**] CTR3D: Cross-view Token Reduction for Dense Multi-view Generation [[Paper](https://openreview.net/pdf?id=3rJQj0xZJv)] [[Code](https://github.com/HKUST-SAIL/CTR3D)]
+* [**arXiv**] On-Policy Codec Distillation for Efficient All-in-One Video Generation [[Paper](https://arxiv.org/pdf/2611.31184)] [[Code](https://github.com/Kiteretsu77/CodecOPSD)]
 #### 2025
 * [**ICML'25**] AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration [[Paper](https://arxiv.org/pdf/2412.11706)] [[Code](https://github.com/wenhao728/AsymRnR)]
 * [**NeurIPS'25**] Frequency-Aware Token Reduction for Efficient Vision Transformer [[Paper](https://openreview.net/pdf?id=Dr06Wjh45k)] [[Code](https://github.com/jhtwosun/frequency-aware-token-pruning)]
