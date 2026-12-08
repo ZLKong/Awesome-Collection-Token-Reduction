@@ -20,7 +20,7 @@ If you find our work useful for your project, please consider citing our paper a
 ```
 
 ## 📢 News
-- **`2026/12/02`** Added WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
+- **`2026/12/08`** Added AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
 - **`2026/01/12`** 🔥🔥 Added new section 🤖***Agentic Systems***.
 - **`2026/01/12`** 🔥🔥 Update paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/pdf/2505.18227v4)": ***Add Agent, Efficient Reasoning, VLA and more reference works***.
 - **`2025/05/25`** Checkout our newly released **position** paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/abs/2505.18227)", which demonstrates how token reduction is leveraged for **more than just efficiency gains**, and outlines key future directions.
@@ -39,6 +39,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 ## 🌁 Vision 
 <a id="vision"></a>
 #### 2026
+* [**NeurIPS'26**] SkipSR: Faster Super-Resolution with Token Skipping [[Paper](https://openreview.net/pdf?id=fVcbQE6MZo)] [[Code](https://rccchoudhury.github.io/skipsr/)]
 * [**NeurIPS'26**] Less is More: Fewer Tokens and Blocks Make AIGI Detection Faster and More Generalizable [[Paper](https://openreview.net/pdf?id=l7AUTUgcKZ)]
 * [**NeurIPS'26**] Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention [[Paper](https://arxiv.org/pdf/2605.23451)] [[Code](https://github.com/Seiun-Sky-debug/SANASR)]
 * [**NeurIPS'26**] Disentangling Channel Semantics in Vision Transformers via Token Decorrelation and Composition-Aware Modulation [[Paper](https://arxiv.org/pdf/2611.10497)] [[Code](https://github.com/kimdanni/MuCa-ViT)]
@@ -196,6 +197,9 @@ A detailed list of papers organized by modality can be found in this [Google She
 <a id="language"></a>
 #### 2026
 * [arXiv] SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models [[Paper](https://arxiv.org/pdf/2610.26793)]
+* [**NeurIPS'26**] Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling [[Paper](https://openreview.net/pdf?id=Iv6yJZqzWG)]
+* [**NeurIPS'26**] RobustPruner: Decoupled Relevance and Uncertainty for Efficient Visual Token Pruning in MLLMs [[Paper](https://openreview.net/pdf?id=M8tBI5LjWD)] [[Code](https://oscakywalker.github.io/RobustPruner_2026/)]
+* [**NeurIPS'26**] OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation [[Paper](https://arxiv.org/pdf/2611.13675)] [[Code](https://github.com/brighterr/OpticalRAG)]
 * [**NeurIPS'26**] Interleaved Latent Thinking and Adaptive Termination for Efficient Reasoning LLMs [[Paper](https://openreview.net/pdf?id=pud2pPkedd)]
 * [**NeurIPS'26**] CalConf: Calibrated Confidence for Efficient Test-Time Reasoning [[Paper](https://openreview.net/pdf?id=pud2pPkedd)] [[Code](https://github.com/tmlr-group/calconf)]
 * [**NeurIPS'26**] TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG [[Paper](https://openreview.net/pdf?id=2UTqijjMAy)] [[Code](https://github.com/tomzhang97/Trident)]
@@ -413,14 +417,19 @@ A detailed list of papers organized by modality can be found in this [Google She
 ## 🎬 Multimodal: Vision-Language (Action) & Omni
 <a id="vision-language(action)-model"></a>
 #### 2027
+* [**AAAI'27**] StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs [[Paper](https://arxiv.org/pdf/2612.05508)]
 * [**WACV'27**] HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering [[Paper](https://arxiv.org/pdf/2603.18558)] [[Code](https://danbenami.github.io/HiMu.io/)]
 * [**WACV'27**] FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models [[Paper](https://arxiv.org/pdf/2610.22146)] [[Code](https://github.com/jiuyixu25/FastVLA)]
 
 #### 2026
+* [arXiv] On-Policy Codec Distillation for Efficient All-in-One Video Generation [[Paper](https://arxiv.org/pdf/2611.31184)] [[Code](https://kiteretsu77.github.io/CodecOPSD_website/)]
 * [arXiv] Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs [[Paper](https://arxiv.org/pdf/2610.36671)] [[Code](https://hyeon9698.github.io/LOWN/)]
 * [arXiv] OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction [[Paper](https://arxiv.org/pdf/2610.01762)] [[Code](https://mcg-nju.github.io/OneStreamer)]
 * [arXiv] VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding [[Paper](https://arxiv.org/pdf/2607.14935)] [[Code](https://mcg-nju.github.io/VideoChat3)]
 * [arXiv] Complementary Future Token Pruning for World Action Models [[Paper](https://arxiv.org/pdf/2610.19957)]
+* [**NeurIPS'26**] STEER: Route-Aware Adaptive Reasoning for Autonomous Driving [[Paper](https://arxiv.org/pdf/2611.00718)]
+* [**NeurIPS'26**] UTOPI: Efficient Egocentric Long-Video Understanding in AR via User-Guided Token Pre-Compression [[Paper](https://arxiv.org/pdf/2611.11562)] [[Code](https://sai-lab-nyu.github.io/utopi/)]
+* [**NeurIPS'26**] TPRL: Adaptive Visual Token Pruning in LVLMs via Language-Guided Reinforcement Learning [[Paper](https://openreview.net/pdf?id=HGL8gQMjLg)] [[Code](https://github.com/MagicVicCoder/TPRL)]
 * [**NeurIPS'26**] TeMPO: Frame-Causal Token Compression for Efficient Video Large Language Models [[Paper](https://openreview.net/pdf?id=6zXzWufbUb)] [[Code](https://laiyingxin2.github.io/TeMPO/)]
 * [**NeurIPS'26**] LifeStream: Token Life-Cycle Modeling for Training-Free Online Video Understanding [[Paper](https://openreview.net/pdf?id=fIhhoX1Hdd)]
 * [**NeurIPS'26**] FocusVLA: Hijacking Attention to Break Visual Token Pruning in Vision-Language-Action Models [[Paper](https://openreview.net/pdf?id=nVC1CnoI2V)] [[Code](https://github.com/1371149/FocusVLA)]
@@ -432,7 +441,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**NeurIPS'26**] Vision Token Pruning via Query-Vision Interaction Decomposition [[Paper](https://arxiv.org/pdf/2610.33215)] [[Code](https://github.com/harshithanjaniathi/QViD)]
 * [**NeurIPS'26**] SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass [[Paper](https://arxiv.org/pdf/2602.03134)] [[Code](https://github.com/qianchen214/SwiftVLM)]
 * [**NeurIPS'26**] TwinPrune: Density-Aware Two-Phase Token Pruning for Vision-Language Models [[Paper](https://arxiv.org/pdf/2610.17530)] [[Code](https://github.com/Kai-Liu001/TwinPrune)]
-* [**NeurIPS'26**] Not All Tokens Should Be Treated Equally: Context Credits Reassignment [[Paper](https://daryl-gsj.github.io/HiCCR/paper.pdf)] [[Code](https://daryl-gsj.github.io/HiCCR/)]
+* [**NeurIPS'26**] Not All Tokens Should Be Treated Equally: Context Credits Reassignment [[Paper](https://arxiv.org/pdf/2611.37368v1)] [[Code](https://daryl-gsj.github.io/HiCCR/)]
 * [**NeurIPS'26**] Beyond Selection: Token Parameterization for Extreme Visual Token Compression [[Paper](https://arxiv.org/pdf/2609.35232)] [[Code](https://zrrraa.github.io/Braco/)]
 * [**NeurIPS'26**] EventPrune: Cascaded Event-Assisted Token Pruning for Efficient First-Person Dynamic Spatial Reasoning [[Paper](https://arxiv.org/pdf/2605.19506)]
 * [**NeurIPS'26**] AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression [[Paper](https://arxiv.org/pdf/2606.24286)] [[Code](https://github.com/YJCX330/AVOC)]
