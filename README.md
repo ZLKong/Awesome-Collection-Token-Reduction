@@ -20,7 +20,7 @@ If you find our work useful for your project, please consider citing our paper a
 ```
 
 ## 📢 News
-- **`2026/12/08`** Added AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
+- **`2026/12/15`** Added AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
 - **`2026/01/12`** 🔥🔥 Added new section 🤖***Agentic Systems***.
 - **`2026/01/12`** 🔥🔥 Update paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/pdf/2505.18227v4)": ***Add Agent, Efficient Reasoning, VLA and more reference works***.
 - **`2025/05/25`** Checkout our newly released **position** paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/abs/2505.18227)", which demonstrates how token reduction is leveraged for **more than just efficiency gains**, and outlines key future directions.
@@ -39,6 +39,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 ## 🌁 Vision 
 <a id="vision"></a>
 #### 2026
+* [**NeurIPS'26**] Accelerated Image Editing via Consistency-Aware Source Token Pruning [[Paper](https://openreview.net/pdf?id=mrTRzrrt4V)]
 * [**NeurIPS'26**] SkipSR: Faster Super-Resolution with Token Skipping [[Paper](https://openreview.net/pdf?id=fVcbQE6MZo)] [[Code](https://rccchoudhury.github.io/skipsr/)]
 * [**NeurIPS'26**] Less is More: Fewer Tokens and Blocks Make AIGI Detection Faster and More Generalizable [[Paper](https://openreview.net/pdf?id=l7AUTUgcKZ)]
 * [**NeurIPS'26**] Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention [[Paper](https://arxiv.org/pdf/2605.23451)] [[Code](https://github.com/Seiun-Sky-debug/SANASR)]
@@ -238,6 +239,8 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**IJCAI'26**] Adaptive GoGI-Skip: Coupling Goal-Gradient Importance with Dynamic Uncertainty for Efficient Reasoning [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/3204.pdf)]
 * [**IJCAI'26**] Sprint or Delve: A Distribution-Aware Approach to Efficient Reasoning [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/2631.pdf)]
 * [**IJCAI'26**] TS-PEFT: Unveiling Token-Level Redundancy in Parameter-Efficient Fine-Tuning [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/1673.pdf)]
+* [**ICML'26**] ConPress: Learning Efficient Reasoning from Multi-Question Contextual Pressure [[Paper](https://arxiv.org/pdf/2602.01472)]
+* [**ICML'26**] IAPO: Information-Aware Policy Optimization for Token-Efficient Reasoning [[Paper](https://arxiv.org/pdf/2602.19049)] [[Code](https://github.com/YinhanHe123/IAPO)]
 * [**ICML'26**] TokenDrop: Token-Level Importance-Aware Backward Propagation Skipping for Efficient LLM Fine-Tuning [[Paper](https://openreview.net/pdf?id=D8DUCALWYb)] [[Code](https://github.com/kimbss470/tokendrop_official)]
 * [**ICML'26**] DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention [[Paper](https://arxiv.org/pdf/2603.08026)] [[Code](https://github.com/scale-snu/DyLLM)] 
 * [**ICML'26**] Token Sparse Attention: Efficient Long-Context Inferencewith Interleaved Token Selection [[Paper](https://openreview.net/pdf?id=BXz2zosn6H)] [[Code](https://github.com/dongwonjo/Token-Sparse-Attention)] 
@@ -417,6 +420,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 ## 🎬 Multimodal: Vision-Language (Action) & Omni
 <a id="vision-language(action)-model"></a>
 #### 2027
+* [**AAAI'27**] SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding [[Paper](https://arxiv.org/pdf/2612.06846)] [[Code](https://github.com/fanyunfeng-bit/SMVP)]
 * [**AAAI'27**] StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs [[Paper](https://arxiv.org/pdf/2612.05508)]
 * [**WACV'27**] HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering [[Paper](https://arxiv.org/pdf/2603.18558)] [[Code](https://danbenami.github.io/HiMu.io/)]
 * [**WACV'27**] FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models [[Paper](https://arxiv.org/pdf/2610.22146)] [[Code](https://github.com/jiuyixu25/FastVLA)]
@@ -731,7 +735,7 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**CVPR'25**] A Stitch in Time Saves Nine: Small VLM is a Precise Guidance for accelerating Large VLMs  [[Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_A_Stitch_in_Time_Saves_Nine_Small_VLM_is_a_CVPR_2025_paper.pdf)] [[Code](https://github.com/NUS-HPC-AI-Lab/SGL)]
 * [**CVPR'25**] PyramidDrop: Accelerating Your Large Vision-Language Models via Pyramid Visual Redundancy Reduction  [[Paper](https://arxiv.org/pdf/2410.17247)] [[Code](https://github.com/Cooperx521/PyramidDrop)]
 * [**CVPR'25**] Hybrid-Level Instruction Injection for Video Token Compression in Multi-modal Large Language Models  [[Paper](https://arxiv.org/pdf/2503.16036)] [[Code](https://github.com/lntzm/HICom)]
-* [**CVPR'25**] PACT: Pruning and Clustering-Based Token Reduction for Faster Visual Language Models [[Paper](https://arxiv.org/pdf/2504.08966)]
+* [**CVPR'25**] PACT: Pruning and Clustering-Based Token Reduction for Faster Visual Language Models [[Paper](https://arxiv.org/pdf/2504.08966)] [[Code](https://github.com/orailix/PACT)]
 * [**CVPR'25**] DivPrune: Diversity-based Visual Token Pruning for Large Multimodal Models [[Paper](https://arxiv.org/abs/2503.02175)] [[Code](https://github.com/vbdi/divprune)]
 * [**CVPR'25**] SynerGen-VL: Towards Synergistic Image Understanding and Generation with Vision Experts and Token Folding [[Paper](https://arxiv.org/abs/2412.09604)]
 * [**CVPR'25**] PVC: Progressive Visual Token Compression for Unified Image and Video Processing in Large Vision-Language Models [[Paper](https://arxiv.org/abs/2412.09613)]
