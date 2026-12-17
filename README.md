@@ -20,7 +20,7 @@ If you find our work useful for your project, please consider citing our paper a
 ```
 
 ## 📢 News
-- **`2026/12/15`** Added AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
+- **`2026/12/18`** Added ICLR 2027, AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
 - **`2026/01/12`** 🔥🔥 Added new section 🤖***Agentic Systems***.
 - **`2026/01/12`** 🔥🔥 Update paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/pdf/2505.18227v4)": ***Add Agent, Efficient Reasoning, VLA and more reference works***.
 - **`2025/05/25`** Checkout our newly released **position** paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/abs/2505.18227)", which demonstrates how token reduction is leveraged for **more than just efficiency gains**, and outlines key future directions.
@@ -196,6 +196,9 @@ A detailed list of papers organized by modality can be found in this [Google She
 
 ## 📝 Language 
 <a id="language"></a>
+#### 2027
+* [**ICLR'27**] Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning [[Paper](https://arxiv.org/pdf/2609.33200)]
+  
 #### 2026
 * [arXiv] SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models [[Paper](https://arxiv.org/pdf/2610.26793)]
 * [**NeurIPS'26**] Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling [[Paper](https://openreview.net/pdf?id=Iv6yJZqzWG)]
@@ -420,6 +423,8 @@ A detailed list of papers organized by modality can be found in this [Google She
 ## 🎬 Multimodal: Vision-Language (Action) & Omni
 <a id="vision-language(action)-model"></a>
 #### 2027
+* [**ICLR'27**] CueKFS: Agentic Cue-Driven Keyframe Selection for Long Video Understanding [[Paper](https://arxiv.org/pdf/2609.31873)]
+* [**ICLR'27**] Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction [[Paper](https://arxiv.org/pdf/2609.32353)] [[Code](https://github.com/Yrxxxxxxxx1007/LT-OPD)]
 * [**AAAI'27**] SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding [[Paper](https://arxiv.org/pdf/2612.06846)] [[Code](https://github.com/fanyunfeng-bit/SMVP)]
 * [**AAAI'27**] StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs [[Paper](https://arxiv.org/pdf/2612.05508)]
 * [**WACV'27**] HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering [[Paper](https://arxiv.org/pdf/2603.18558)] [[Code](https://danbenami.github.io/HiMu.io/)]
