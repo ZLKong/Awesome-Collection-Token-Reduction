@@ -20,7 +20,7 @@ If you find our work useful for your project, please consider citing our paper a
 ```
 
 ## 📢 News
-- **`2026/12/18`** Added ICLR 2027, AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
+- **`2026/12/22`** Added ICLR 2027, AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
 - **`2026/01/12`** 🔥🔥 Added new section 🤖***Agentic Systems***.
 - **`2026/01/12`** 🔥🔥 Update paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/pdf/2505.18227v4)": ***Add Agent, Efficient Reasoning, VLA and more reference works***.
 - **`2025/05/25`** Checkout our newly released **position** paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/abs/2505.18227)", which demonstrates how token reduction is leveraged for **more than just efficiency gains**, and outlines key future directions.
@@ -38,6 +38,13 @@ A detailed list of papers organized by modality can be found in this [Google She
 
 ## 🌁 Vision 
 <a id="vision"></a>
+#### 2027
+* [**WACV'27**] AdapTR: Proxy-Adaptive Token Reduction for Diffusion Models [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Lee_AdapTR_Proxy-Adaptive_Token_Reduction_for_Diffusion_Models_WACV_2027_paper.pdf)]
+* [**WACV'27**] RAPID: Region-aware Attention-driven Token Pruning for Accelerated Inpainting Diffusion [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Danielyan_RAPID_Region-aware_Attention-driven_Token_Pruning_for_Accelerated_Inpainting_Diffusion_WACV_2027_paper.pdf)]
+* [**WACV'27**] DAToMe: Distortion-Aware Token Merging for Omnidirectional Video [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Seshimo_DAToMe_Distortion-Aware_Token_Merging_for_Omnidirectional_Video_WACV_2027_paper.pdf)]
+* [**WACV'27**] Consomme: Conditioned Token Merging for Split Inference [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Ngo_Consomme_Conditioned_Token_Merging_for_Split_Inference_WACV_2027_paper.pdf)] [[Code](https://github.com/Borakleon/Consomme)]
+* [**WACV'27**] MaskMerge: Structure-aware Token Merging for Efficient Instance Segmentation [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Balaji_MaskMerge_Structure-aware_Token_Merging_for_Efficient_Instance_Segmentation_WACV_2027_paper.pdf)]
+
 #### 2026
 * [**NeurIPS'26**] Accelerated Image Editing via Consistency-Aware Source Token Pruning [[Paper](https://openreview.net/pdf?id=mrTRzrrt4V)]
 * [**NeurIPS'26**] SkipSR: Faster Super-Resolution with Token Skipping [[Paper](https://openreview.net/pdf?id=fVcbQE6MZo)] [[Code](https://rccchoudhury.github.io/skipsr/)]
@@ -201,6 +208,7 @@ A detailed list of papers organized by modality can be found in this [Google She
   
 #### 2026
 * [arXiv] SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models [[Paper](https://arxiv.org/pdf/2610.26793)]
+* [**NeurIPS'26**] TPRL: Adaptive Visual Token Pruning in LVLMs via Language-Guided Reinforcement Learning [[Paper](https://arxiv.org/pdf/2611.11901)] [[Code](https://github.com/MobiusDai/AES)]
 * [**NeurIPS'26**] Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling [[Paper](https://openreview.net/pdf?id=Iv6yJZqzWG)]
 * [**NeurIPS'26**] RobustPruner: Decoupled Relevance and Uncertainty for Efficient Visual Token Pruning in MLLMs [[Paper](https://openreview.net/pdf?id=M8tBI5LjWD)] [[Code](https://oscakywalker.github.io/RobustPruner_2026/)]
 * [**NeurIPS'26**] OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation [[Paper](https://arxiv.org/pdf/2611.13675)] [[Code](https://github.com/brighterr/OpticalRAG)]
@@ -425,8 +433,19 @@ A detailed list of papers organized by modality can be found in this [Google She
 #### 2027
 * [**ICLR'27**] CueKFS: Agentic Cue-Driven Keyframe Selection for Long Video Understanding [[Paper](https://arxiv.org/pdf/2609.31873)]
 * [**ICLR'27**] Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction [[Paper](https://arxiv.org/pdf/2609.32353)] [[Code](https://github.com/Yrxxxxxxxx1007/LT-OPD)]
+* [**AAAI'27**] DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs [[Paper](https://arxiv.org/pdf/2612.05634)] [[Code](https://github.com/msls38/DriveSink)]
 * [**AAAI'27**] SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding [[Paper](https://arxiv.org/pdf/2612.06846)] [[Code](https://github.com/fanyunfeng-bit/SMVP)]
 * [**AAAI'27**] StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs [[Paper](https://arxiv.org/pdf/2612.05508)]
+* [**WACV'27**] Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Gupta_Every_Token_Counts_A_Self-Similarity_based_Framework_for_Counting_in_WACV_2027_paper.pdf)] 
+* [**WACV'27**] Question-Sufficiency Pruning: Adaptive Token Allocation and Strategy Routing for Efficient Multimodal LLMs [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Ashish_Question-Sufficiency_Pruning_Adaptive_Token_Allocation_and_Strategy_Routing_for_Efficient_WACV_2027_paper.pdf)]
+* [**WACV'27**] BOND: Layer-Wise Structural Reference Calibration with Synthetic Probes for Visual-Token Pruning [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Liu_BOND_Layer-Wise_Structural_Reference_Calibration_with_Synthetic_Probes_for_Visual-Token_WACV_2027_paper.pdf)] [[Code](https://github.com/laufenghao-design/bond)]
+* [**WACV'27**] SVD-Prune: Spectral Vision Token Pruning under Extreme Compression [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Apedo_SVD-Prune_Spectral_Vision_Token_Pruning_under_Extreme_Compression_WACV_2027_paper.pdf)] [[Code](https://github.com/anoncvlab/svdPrune)]
+* [**WACV'27**] ReDiPrune: Relevance-Diversity Pre-Projection Token Pruning for Efficient Multimodal LLMs [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Yu_ReDiPrune_Relevance-Diversity_Pre-Projection_Token_Pruning_for_Efficient_Multimodal_LLMs_WACV_2027_paper.pdf)] [[Code](https://github.com/UA-CVML/ReDiPrune)]
+* [**WACV'27**] Beyond Correlation: Causal Token Pruning for Efficient Vision-Language Model Inference [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Zheng_Beyond_Correlation_Causal_Token_Pruning_for_Efficient_Vision-Language_Model_Inference_WACV_2027_paper.pdf)]
+* [**WACV'27**] TORINO: Token Reduction via Interpretable Concept Overlap in Vision-Language Models [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Renzulli_TORINO_Token_Reduction_via_Interpretable_Concept_Overlap_in_Vision-Language_Models_WACV_2027_paper.pdf)] [[Code](https://eidoslab.github.io/TORINO)]
+* [**WACV'27**] CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Park_CatchUp_Depth-Aware_Re-Admission_of_Visual_Tokens_for_Efficient_Large_Vision-Language_WACV_2027_paper.pdf)] [[Code](https://github.com/pej0918/CatchUp)]
+* [**WACV'27**] S<sup>2</sup>Prune: Spatially Structured Visual Token Pruning for Multimodal Large Language Models [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Jia_S2Prune_Spatially_Structured_Visual_Token_Pruning_for_Multimodal_Large_Language_WACV_2027_paper.pdf)] [[Code](https://github.com/yuanyuanjia71-spec/S2Prune)]
+* [**WACV'27**] Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Shin_Dont_Ask_the_LLM_Visual_Token_Pruning_with_Spectral_Structure_WACV_2027_paper.pdf)] [[Code](https://github.com/sejong-rcv/ST-Pruner)]
 * [**WACV'27**] HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering [[Paper](https://arxiv.org/pdf/2603.18558)] [[Code](https://danbenami.github.io/HiMu.io/)]
 * [**WACV'27**] FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models [[Paper](https://arxiv.org/pdf/2610.22146)] [[Code](https://github.com/jiuyixu25/FastVLA)]
 
