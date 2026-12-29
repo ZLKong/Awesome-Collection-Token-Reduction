@@ -20,7 +20,7 @@ If you find our work useful for your project, please consider citing our paper a
 ```
 
 ## 📢 News
-- **`2026/12/22`** Added ICLR 2027, AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
+- **`2026/12/29`** Added ICLR 2027, AAAI 2027, WACV 2027, NeurIPS 2026, COLM 2026, IROS 2026, EMNLP 2026, IJCAI 2026, ACM MM 2026, ECCV 2026, ICML 2026, ACL 2026, CVPR 2026, ICLR 2026, ICRA 2026, AAAI 2026, WACV 2026, ICASSP 2026, 3DV 2026, TMLR 2026.
 - **`2026/01/12`** 🔥🔥 Added new section 🤖***Agentic Systems***.
 - **`2026/01/12`** 🔥🔥 Update paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/pdf/2505.18227v4)": ***Add Agent, Efficient Reasoning, VLA and more reference works***.
 - **`2025/05/25`** Checkout our newly released **position** paper "[Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality](https://arxiv.org/abs/2505.18227)", which demonstrates how token reduction is leveraged for **more than just efficiency gains**, and outlines key future directions.
@@ -39,6 +39,12 @@ A detailed list of papers organized by modality can be found in this [Google She
 ## 🌁 Vision 
 <a id="vision"></a>
 #### 2027
+* [**WACV'27**] Spend Tokens Where They Matter: Single-Pass Budget Allocation for Adaptive Image Tokenization [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/R_Spend_Tokens_Where_They_Matter_Single-Pass_Budget_Allocation_for_Adaptive_WACV_2027_paper.pdf)]
+* [**WACV'27**] How Many Visual Tokens Does an Image Need? Estimating Adaptive Budgets for 1D Visual Tokenizers [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Ha_How_Many_Visual_Tokens_Does_an_Image_Need_Estimating_Adaptive_WACV_2027_paper.pdf)]
+* [**WACV'27**] Thinking from Above: Efficient Spatial Reasoning with Bird’s-Eye-View Visual Tokens [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Siddiqui_Thinking_from_Above_Efficient_Spatial_Reasoning_with_Birds-Eye-View_Visual_Tokens_WACV_2027_paper.pdf)]
+* [**WACV'27**] Motion-Calibrated Dynamic Token Memory for UAV Tracking [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Yang_Motion-Calibrated_Dynamic_Token_Memory_for_UAV_Tracking_WACV_2027_paper.pdf)]
+* [**WACV'27**] SATOR: Backpropagation-Free 3D Test-Time Adaptation via Sample-Adaptive Token Routing [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Kong_SATOR_Backpropagation-Free_3D_Test-Time_Adaptation_via_Sample-Adaptive_Token_Routing_WACV_2027_paper.pdf)] [[Code](https://noheat61.github.io/GPA-VGGT/)]
+* [**WACV'27**] GPA-VGGT: Geometry-Preserving Acceleration of VGGT [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Sung_GPA-VGGT_Geometry-Preserving_Acceleration_of_VGGT_WACV_2027_paper.pdf)] [[Code](https://noheat61.github.io/GPA-VGGT/)]
 * [**WACV'27**] AdapTR: Proxy-Adaptive Token Reduction for Diffusion Models [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Lee_AdapTR_Proxy-Adaptive_Token_Reduction_for_Diffusion_Models_WACV_2027_paper.pdf)]
 * [**WACV'27**] RAPID: Region-aware Attention-driven Token Pruning for Accelerated Inpainting Diffusion [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Danielyan_RAPID_Region-aware_Attention-driven_Token_Pruning_for_Accelerated_Inpainting_Diffusion_WACV_2027_paper.pdf)]
 * [**WACV'27**] DAToMe: Distortion-Aware Token Merging for Omnidirectional Video [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Seshimo_DAToMe_Distortion-Aware_Token_Merging_for_Omnidirectional_Video_WACV_2027_paper.pdf)]
@@ -436,6 +442,11 @@ A detailed list of papers organized by modality can be found in this [Google She
 * [**AAAI'27**] DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs [[Paper](https://arxiv.org/pdf/2612.05634)] [[Code](https://github.com/msls38/DriveSink)]
 * [**AAAI'27**] SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding [[Paper](https://arxiv.org/pdf/2612.06846)] [[Code](https://github.com/fanyunfeng-bit/SMVP)]
 * [**AAAI'27**] StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs [[Paper](https://arxiv.org/pdf/2612.05508)]
+* [**WACV'27**] MedSTP: Preserving Subspace and Transition Evidence for Medical VQA Token Pruning [[Paper](https://arxiv.org/pdf/2610.22751)]
+* [**WACV'27**] OmniCurve: Covering-Distortion Curves for OmniLLM Token Pruning [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Wu_OmniCurve_Covering-Distortion_Curves_for_OmniLLM_Token_Pruning_WACV_2027_paper.pdf)]
+* [**WACV'27**] SLICEChat: Progressive In-Encoder Token Pruning for Whole-Slide Pathology Language Models [[Paper](https://arxiv.org/pdf/2609.24894)] [[Code](https://github.com/DhruvMakwana/SurgQ-VLM)]
+* [**WACV'27**] SurgQ-VLM: Question-Conditioned Dual-Stream Compression and Answer-Type-Aware Reinforcement for Surgical Video Question Answering [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Makwana_SurgQ-VLM_Question-Conditioned_Dual-Stream_Compression_and_Answer-Type-Aware_Reinforcement_for_Surgical_Video_WACV_2027_paper.pdf)] [[Code](https://github.com/ali-kerem/SLICEChat)]
+* [**WACV'27**] LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Hu_LoC-Path_Learning_to_Compress_for_Pathology_Multimodal_Large_Language_Models_WACV_2027_paper.pdf)] [[Code](https://github.com/WinstonHuTiger/loc_path)]
 * [**WACV'27**] Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Gupta_Every_Token_Counts_A_Self-Similarity_based_Framework_for_Counting_in_WACV_2027_paper.pdf)] 
 * [**WACV'27**] Question-Sufficiency Pruning: Adaptive Token Allocation and Strategy Routing for Efficient Multimodal LLMs [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Ashish_Question-Sufficiency_Pruning_Adaptive_Token_Allocation_and_Strategy_Routing_for_Efficient_WACV_2027_paper.pdf)]
 * [**WACV'27**] BOND: Layer-Wise Structural Reference Calibration with Synthetic Probes for Visual-Token Pruning [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Liu_BOND_Layer-Wise_Structural_Reference_Calibration_with_Synthetic_Probes_for_Visual-Token_WACV_2027_paper.pdf)] [[Code](https://github.com/laufenghao-design/bond)]
